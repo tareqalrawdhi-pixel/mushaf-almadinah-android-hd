@@ -1,0 +1,6 @@
+{
+  "name": "القرآن الكريم ـ دقة HD",
+  "description": "تطبيق القرآن الكريم بدقة الفيكتور الفائقة HD برواية حفص عن عاصم قراءة وسماعاً وتفسيراً ومعاني كلمات مع 6 ثيمات وتنبيهات السجدات ومزامنة قريبة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
