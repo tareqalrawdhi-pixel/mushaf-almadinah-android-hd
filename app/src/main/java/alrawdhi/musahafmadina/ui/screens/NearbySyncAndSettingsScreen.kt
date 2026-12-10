@@ -1256,7 +1256,7 @@ fun NearbySyncAndSettingsScreen(
                                 )
                                 Spacer(Modifier.width(8.dp))
                                 Text(
-                                    text = "al.rawdhiappdev@gmail.com",
+                                    text = "tareqalrawdhi@gmail.com",
                                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
                                     color = MaterialTheme.colorScheme.primary
                                 )

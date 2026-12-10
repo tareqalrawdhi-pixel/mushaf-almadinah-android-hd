@@ -164,11 +164,11 @@ class AppUpdateManager {
         const val EXPECTED_APPLICATION_ID = "alrawdhi.musahafmadina.hd"
 
         const val OFFICIAL_SITE_URL = "https://quran-madinah-site.vercel.app/"
-        const val PRIMARY_RELEASE_INFO_URL = "https://quran-madinah-site.vercel.app/api/release-info?edition=hd"
+        const val PRIMARY_RELEASE_INFO_URL = "https://quran-madinah-site.vercel.app/api/release-info-hd"
         const val GITHUB_LATEST_RELEASE_API =
-            "https://api.github.com/repos/tareqalrawdhi-pixel/mushaf-almadinah-hd-android/releases/latest"
+            "https://api.github.com/repos/tareqalrawdhi-pixel/mushaf-almadinah-android-hd/releases/latest"
         const val GITHUB_RELEASES_PAGE_URL =
-            "https://github.com/tareqalrawdhi-pixel/mushaf-almadinah-hd-android/releases"
+            "https://github.com/tareqalrawdhi-pixel/mushaf-almadinah-android-hd/releases"
 
         // Companion edition ("القرآن الكريم ـ المدينة المنورة") download references
         const val COMPANION_APP_TITLE = "القرآن الكريم ـ المدينة المنورة"
